@@ -29,4 +29,4 @@ To determine the acceleration of four bar linkages given, input is crank(ω2) an
 ### Register Number: 26018325
 
 ## RESULT:
- ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
+ Thus the displacement,acceleration & velocity a analysis for the given four bar mechanism  is simulated
